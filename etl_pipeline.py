@@ -3,7 +3,7 @@ from sqlalchemy import create_engine, text
 import sys
 import os
 
-# --- Configuration ---
+# --- Configs ---
 DB_NAME = 'university.db'  # Local SQLite database file
 CSV_FILE = 'universitycourses.csv'
 TABLE_NAME = 'university_courses'
